@@ -1,0 +1,14 @@
+[
+    {
+        "name": "Navya",
+        "marks": 80,
+        "attendance": 60,
+        "result": "Pass"
+    },
+    {
+        "name": "Ravi",
+        "marks": 75,
+        "attendance": 55,
+        "result": "Pass"
+    }
+]
